@@ -1,8 +1,8 @@
 # Fintech Architecture Patterns
 
-Battle-tested architecture patterns for building regulated financial systems.
+Architecture patterns for building regulated financial systems.
 
-Distilled from 17 years of building payment systems, trading platforms, and fintech scale-ups at BNP Paribas, Société Générale, Crédit Agricole, and startups across Europe and the Middle East.
+Distilled from nearly 20 years of building software in five countries, including at BNP Paribas, Société Générale, Crédit Agricole and Desjardins, and from running engineering at a supervised fintech today.
 
 ---
 
@@ -83,25 +83,25 @@ Found a pattern missing? Have a war story to share?
 
 ## About
 
-Created by **[Khaled Souf](https://ksouf.com)** — Fractional CTO for Fintech.
+I'm **[Khaled Souf](https://ksouf.com)**, Co-founder & CPTO at [Togethrust](https://togethrust.com), an ACPR-supervised French fintech, and Fractional CTO.
 
-I help fintech founders build systems that scale and pass regulatory scrutiny.
+Alongside it, I run engineering at startups a few days a month, until we have hired the person who takes over. I also run tech audits for founders and technical due diligence for investors, at most two engagements at a time.
 
-[![Book a Discovery Call](https://img.shields.io/badge/Book%20a%20Discovery%20Call-4285F4?style=for-the-badge)](https://cal.com/khaled-souf-wthqet)
+[![Book a free 30-min call](https://img.shields.io/badge/Book%20a%20free%2030--min%20call-BC2F17?style=for-the-badge)](https://cal.com/khaled-souf-wthqet/discovery-call)
 
 ---
 
 ## Related Resources
 
-- [Fintech CTO Checklist](https://github.com/ksouf/fintech-cto-checklist) — Pre-seed to Series A readiness
-- [DDD Europe Workshop](https://github.com/ksouf/dddeu22-let-me-be-free-typescript) — Domain-Driven Design in practice
+- [Fintech CTO Checklist](https://github.com/ksouf/fintech-cto-checklist): pre-seed to Series A readiness
+- [DDD Europe Workshop](https://github.com/ksouf/dddeu22-let-me-be-free-typescript): Domain-Driven Design in practice
 
 ---
 
 ## License
 
-MIT — Use freely, attribution appreciated.
+MIT. Use freely, attribution appreciated.
 
 ---
 
-*"The best architecture is the one that lets you sleep at night — especially when you're processing other people's money."*
+*"The best architecture is the one that lets you sleep at night, especially when you're processing other people's money."*
